@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}注册 · Blog{% endblock %}
+
+{% block content %}
+  <h1>注册</h1>
+
+  <form class="post-form" action="{% url 'accounts:register' %}" method="post">
+    {% csrf_token %}
+    {{ form.as_div }}
+    <button type="submit">注册</button>
+  </form>
+
+  <p class="hint">已有账号？<a href="{% url 'accounts:login' %}">直接登录</a></p>
+{% endblock %}

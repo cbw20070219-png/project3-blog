@@ -7,6 +7,7 @@ from .models import BlogPost
 class BlogPostAdmin(admin.ModelAdmin):
     """在 admin 后台管理博文。"""
 
-    list_display = ("title", "date_added")
+    list_display = ("title", "owner", "date_added")
+    list_filter = ("owner", "date_added")
     search_fields = ("title", "text")
     ordering = ("-date_added",)

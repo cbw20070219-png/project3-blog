@@ -11,11 +11,29 @@
   <header class="topbar">
     <a class="brand" href="{% url 'blogs:index' %}">Blog</a>
     <nav class="nav">
-      <a href="{% url 'blogs:new_post' %}">写博文</a>
+      {% if user.is_authenticated %}
+        <span class="who">你好，{{ user.username }}</span>
+        <a href="{% url 'blogs:new_post' %}">写博文</a>
+        <form class="logout" action="{% url 'accounts:logout' %}" method="post">
+          {% csrf_token %}
+          <button type="submit">退出</button>
+        </form>
+      {% else %}
+        <a href="{% url 'accounts:login' %}">登录</a>
+        <a href="{% url 'accounts:register' %}">注册</a>
+      {% endif %}
     </nav>
   </header>
 
   <main class="container">
+    {% if messages %}
+      <ul class="messages">
+        {% for message in messages %}
+          <li class="message {{ message.tags }}">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
     {% block content %}{% endblock %}
   </main>
 

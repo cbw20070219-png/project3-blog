@@ -20,6 +20,8 @@ from django.urls import include, path
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    # 账户相关：登录、退出、注册（accounts/urls.py）
+    path("accounts/", include("accounts.urls")),
     # 博客主页、写博文、编辑博文（blogs/urls.py）
     path("", include("blogs.urls")),
 ]
