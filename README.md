@@ -46,14 +46,14 @@ Blog/
 │  ├─ forms.py                # BlogPostForm（只暴露 title、text）
 │  ├─ views.py                # index / new_post / edit_post
 │  ├─ urls.py                 # 应用路由，app_name = "blogs"
-│  ├─ tests.py                # 14 个测试
+│  ├─ tests.py                # 13 个测试
 │  ├─ migrations/             # 0001 建表，0002 增加 owner
 │  ├─ static/blogs/style.css
 │  └─ templates/blogs/        # index.html、new_post.html、edit_post.html
 ├─ accounts/                  # 账户应用
 │  ├─ urls.py                 # 内置认证路由 + register/
 │  ├─ views.py                # register()
-│  ├─ tests.py                # 6 个测试
+│  ├─ tests.py                # 7 个测试
 │  └─ templates/              # （模板统一放在项目级 templates/）
 ├─ templates/                 # 项目级模板
 │  ├─ base.html               # 导航、登录态、消息提示
