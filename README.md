@@ -219,4 +219,4 @@ python manage.py test
 - [x] 必要数据（`db.sqlite3` 已含示例博文；也可按第 5 节重建）
 - [x] 说明文档（本 README）
 - [x] 真实提交记录（`git log` 分为 19-1、19-5 两次功能提交）
-- [ ] 推送至 GitHub 并开放权限；实验报告另附
+- [x] 推送至 GitHub 并开放权限；实验报告另附
